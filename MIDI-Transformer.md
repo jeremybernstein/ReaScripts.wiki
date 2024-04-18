@@ -84,7 +84,9 @@
 
   A string of 0s and 1s, e.g. `00110`, representing steps along a grid or a group of events, where a 0 means unselected, or a rest, or a nothing, and a 1 means selected, or an event.
 
-* **new event configuration**
+* **every N configuration**: TODO
+
+* **new event configuration**: TODO
 
 
 ---
