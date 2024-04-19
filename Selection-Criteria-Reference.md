@@ -269,6 +269,14 @@
     no parameters
     ```
 
+  * **Similar to Selection** [`:similar`]
+
+    Select events with the same type as any events selected at the time the action is run.
+
+    ```
+    no parameters
+    ```
+
 * **Property** [`$property`]
 
   * **Selected** [`:isselected`]
