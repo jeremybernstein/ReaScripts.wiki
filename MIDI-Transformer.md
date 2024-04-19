@@ -1,10 +1,8 @@
-## MIDI Transformer
-
-### Detailed Documentation
+## MIDI Transformer - Detailed Documentation
 
 ---
 
-
+[Parameter Types](https://github.com/jeremybernstein/ReaScripts/wiki/Parameter-Types)
 
 ---
 
