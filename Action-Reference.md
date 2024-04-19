@@ -255,14 +255,38 @@
 * **Property** [`$property`]
 
   * **Set to Fixed Value** [`=`]
-
+  
     Set the event flags.
-
+  
     ```
     Parameter 1: event flags (menu enum), one of:
     ```
-
+  
     * Clear [`0`]: unselected, unmuted
+    * Selected [`1`]: selected, unmuted
+    * Muted [`2`]: unselected, muted
+    * Selected + Muted [`3`]: selected, muted
+  
+  * **Add Property** [`:addprop`]
+  
+    Add a single event flag.
+  
+    ```
+    Parameter 1: event flags (menu enum), one of:
+    ```
+  
+    * Selected [`1`]: selected, unmuted
+    * Muted [`2`]: unselected, muted
+    * Selected + Muted [`3`]: selected, muted
+  
+  * **Remove Property** [`:removeprop`]
+  
+    Remove a single event flag.
+  
+    ```
+    Parameter 1: event flags (menu enum), one of:
+    ```
+  
     * Selected [`1`]: selected, unmuted
     * Muted [`2`]: unselected, muted
     * Selected + Muted [`3`]: selected, muted
