@@ -1,5 +1,6 @@
+Each row will have a target and a condition (most conditions can also be negated). The condition might have some parameters. Criteria can be combined with AND or OR boolean operations (and you have some virtual parentheses if you need them).
 
-#### <u>Scope</u>
+Selection Criteria have a *scope* – at the moment, Selection scope can be:
 
 * **Everywhere** [`$everywhere`]: all events in all items in the project
 * **Selected Items** [`$selected`]: all events in any selected items in the project
