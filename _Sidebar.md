@@ -1,5 +1,8 @@
 # MIDI Transformer
 * [Parameter Types](https://github.com/jeremybernstein/ReaScripts/wiki/Parameter-Types)
-* [Selection Scope](https://github.com/jeremybernstein/ReaScripts/wiki/Selection-Scope)
-* [Selection Criteria](https://github.com/jeremybernstein/ReaScripts/wiki/Selection-Criteria)
-* [Action Reference](https://github.com/jeremybernstein/ReaScripts/wiki/Action-Reference)
+* Selection Criteria
+  * [Selection Scope](https://github.com/jeremybernstein/ReaScripts/wiki/Selection-Scope)
+  * [Selection Criteria Reference](https://github.com/jeremybernstein/ReaScripts/wiki/Selection-Criteria-Reference)
+* Actions
+  * [Action Scope](https://github.com/jeremybernstein/ReaScripts/wiki/Action-Scope)
+  * [Action Reference](https://github.com/jeremybernstein/ReaScripts/wiki/Action-Reference)
