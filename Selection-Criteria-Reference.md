@@ -46,6 +46,15 @@
 
     Selects events which fall between two absolute positions in time. The end of the range *is not* included in the selection.
 
+  * **Similar to Selection** [`:similar`]
+
+    Select events with a similar position to any events selected at the time the action is run.
+
+    ```
+    Parameter 1: pre-slop (length)
+    Parameter 2: post-slop (length)
+    ```
+
   * **On Grid** [`:ongrid`]
 
     	no parameters
@@ -150,6 +159,15 @@
 
     Selects notes which fall between two absolute positions in time. The end of the range *is not* included in the selection.
 
+  * **Similar to Selection** [`:similar`]
+
+    Select events with a similar position to any events selected at the time the action is run.
+
+    ```
+    Parameter 1: pre-slop (length)
+    Parameter 2: post-slop (length)
+    ```
+
 * **Channel** [`$channel`]
 
   Corresponds to the low 4 bits of the status byte of the MIDI message, identifying the channel.
@@ -206,6 +224,14 @@
     ```
 
     Selects events within the given channel range. The end of the range *is not* included in the selection.
+
+  * **Similar to Selection** [`:similar`]
+
+    Select events with the same channel as any events selected at the time the action is run.
+
+    ```
+    no parameters
+    ```
 
 * **Type** [`$type`]
 
@@ -400,6 +426,15 @@
 
     Selects events with a Value 1 byte (1st data byte) within the specified range. The end of the range *is not* included in the selection.
 
+  * **Similar to Selection** [`:similar`]
+
+    Select events with a similar Value 1 byte to any events selected at the time the action is run.
+
+    ```
+    Parameter 1: pre-slop (MIDI value, or percent)
+    Parameter 2: post-slop (MIDI value, or percent)
+    ```
+
 * **Value 2** [`$value2`]
 
   Corresponds to the second data byte of a 2/3-byte MIDI message. Program Change and Channel Pressure (Aftertouch) messages do not use a 2nd data byte byte (it will be 0). Pitch Bend messages in MIDI Transformer do not use Value 2: the consolidated 14-bit value can be selected using Value 1.
@@ -457,6 +492,15 @@
 
     Selects events with a Value 2 byte (2nd data byte) within the specified range. The end of the range *is not* included in the selection.
 
+  * **Similar to Selection** [`:similar`]
+
+    Select events with a similar Value 2 byte to any events selected at the time the action is run.
+
+    ```
+    Parameter 1: pre-slop (MIDI value, or percent)
+    Parameter 2: post-slop (MIDI value, or percent)
+    ```
+
 * **Velocity** [`$velocity`] *N.B.: NOTES ONLY*
 
   Velocity is equivalent to Value 2 for note events (it's the 2nd data byte of a note-on event). MIDI Transformer does not permit you to turn a note-on into a de facto note-off by changing its velocity to 0.
@@ -512,6 +556,15 @@
 
     Selects note events with a velocity within the specified range. The end of the range *is not* included in the selection.
 
+  * **Similar to Selection** [`:similar`]
+
+    Select events with a similar velocity to any events selected at the time the action is run.
+
+    ```
+    Parameter 1: pre-slop (MIDI value, 0-127)
+    Parameter 2: post-slop (MIDI value, 0-127)
+    ```
+
 * **Release Velocity** [`$relvel`] *N.B.: NOTES ONLY*
 
   Release Velocity is the 2nd data byte of a note-**off** event, and as such otherwise unreachable using MIDI Transformer. Many MIDI devices and plugins ignore release velocity.
@@ -566,6 +619,15 @@
     	Parameter 2: end of range (MIDI value, 0-127)
 
     Selects note events with a release velocity within the specified range. The end of the range *is not* included in the selection.
+
+  * **Similar to Selection** [`:similar`]
+
+    Select events with a similar release velocity to any events selected at the time the action is run.
+
+    ```
+    Parameter 1: pre-slop (MIDI value, 0-127)
+    Parameter 2: post-slop (MIDI value, 0-127)
+    ```
 
 * **Last Event** [`$lastevent`]
 
