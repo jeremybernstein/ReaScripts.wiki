@@ -1,4 +1,4 @@
-Similarly to Selection Criteria, each row will have a target and an operation, which might have some parameters.
+The bottom part of the pane (Purple) is for Actions. As with Selection Criteria, each row in the table will have a target and an operation, which might have some parameters.
 
 Actions also have a scope. At the moment, these are:
 
