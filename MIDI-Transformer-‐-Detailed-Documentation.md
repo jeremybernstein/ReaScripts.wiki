@@ -1,8 +1,8 @@
-* [Background & Basics](#background-&-basics)
-* [Availability](#availability)
-* [Presets...](#presets...)
-* [...and Scripts](#---and-scripts)
-
+* Introduction
+  * [Background & Basics](#background--basics)
+  * [Availability](#availability)
+  * [Presets...](#presets)
+  * [...and Scripts](#and-scripts)
 * [Parameter Types](https://github.com/jeremybernstein/ReaScripts/wiki/Parameter-Types)
 * Selection Criteria
   * [Selection Scope](https://github.com/jeremybernstein/ReaScripts/wiki/Selection-Scope)
