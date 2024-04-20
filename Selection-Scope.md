@@ -1,4 +1,4 @@
-Each row will have a target and a condition (most conditions can also be negated). The condition might have some parameters. Criteria can be combined with AND or OR boolean operations (and you have some virtual parentheses if you need them).
+The top part of the Transformer Pane (Green) is for Selection Criteria. Each row will have a target and a condition (most conditions can also be negated). The condition might have some parameters. Criteria can be combined with AND or OR boolean operations (and you have some virtual parentheses if you need them).
 
 Selection Criteria have a *scope* – at the moment, Selection scope can be:
 
