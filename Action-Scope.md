@@ -1,3 +1,5 @@
+Similarly to Selection Criteria, each row will have a target and an operation, which might have some parameters.
+
 Actions also have a scope. At the moment, these are:
 
 - **Select** [`$select`]
