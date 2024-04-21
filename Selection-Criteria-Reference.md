@@ -246,7 +246,9 @@
     ```
 
     * Note (`0x90`) [`$note`]
+
       (MIDiots: note that you cannot directly select note-off events (`0x80`), but you can modify position and velocity of the note-off by adjusting the length and release velocity via the note-on event)
+
     * Poly Pressure (`0xA0`) [`$polyat`]
     * Controller (`0xB0`) (continuous controller) [`$cc`]
     * Program Change (`0xC0`) [`$pc`]
