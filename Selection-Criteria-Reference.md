@@ -376,6 +376,18 @@
     * B [`b`]
 
       *Sorry, enharmonic spellings not currently supported :-/*   
+  * **CC has Curve** [`:cchascurve`]
+
+    ```
+    Parameter 1: curve type (menu enum), one of:
+    ```
+
+    * Square [`$square`]
+    * Linear [`$linear`]
+    * Slow Start/End [`$slowstartend`]
+    * Fast Start [`$faststart`]
+    * Fast End [`$fastend`]
+    * Bezier [`$bezier`]
 
 * **Value 1** [`$value1`]
 
