@@ -246,19 +246,12 @@
     ```
 
     * Note (`0x90`) [`$note`]
-
       (MIDiots: note that you cannot directly select note-off events (`0x80`), but you can modify position and velocity of the note-off by adjusting the length and release velocity via the note-on event)
-
     * Poly Pressure (`0xA0`) [`$polyat`]
-
     * Controller (`0xB0`) (continuous controller) [`$cc`]
-
     * Program Change (`0xC0`) [`$pc`]
-
     * Aftertouch (channel pressure, `0xD0`) [`$at`]
-
     * Pitch Bend (`0xE0`) [`$pb`]
-
     * System Exclusive/Text (`0xF0`) [`$syx`]
 
   * **All** [`:all`]
@@ -352,27 +345,16 @@
     ```
 
     * C [`c`]
-
     * C# [`c#`]
-
     * D [`d`]
-
     * D# [`d#`]
-
     * E [`e`]
-
     * F [`f`]
-
     * F# [`f#`]
-
     * G [`g`]
-
     * G# [`g#`]
-
     * A [`a`]
-
     * A# [`a#`]
-
     * B [`b`]
 
       *Sorry, enharmonic spellings not currently supported :-/*   
