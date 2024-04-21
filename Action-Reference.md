@@ -291,6 +291,23 @@
     * Muted [`2`]: unselected, muted
     * Selected + Muted [`3`]: selected, muted
 
+  * **CC Set Curve** [`:ccsetcurve`]
+
+    ```
+    Parameter 1: curve type (menu enum), one of:
+    ```
+  
+    * Square [`$square`]
+    * Linear [`$linear`]
+    * Slow Start/End [`$slowstartend`]
+    * Fast Start [`$faststart`]
+    * Fast End [`$fastend`]
+    * Bezier [`$bezier`]
+
+    ```
+    Parameter 2: bezier extension data (floating-point number, -1 - 1) (only valid for bezier curve type)
+    ```
+
 * **Value 1** [`$value1`]
 
   * **Add** [`+`]
