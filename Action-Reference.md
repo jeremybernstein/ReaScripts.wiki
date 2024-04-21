@@ -303,11 +303,10 @@
     * Fast Start [`$faststart`]
     * Fast End [`$fastend`]
     * Bezier [`$bezier`]
-
-
+    
     ```
     Parameter 2: bezier extension data (floating-point number, -1 - 1), 
-      only valid for bezier curve type
+                 only valid for bezier curve type
     ```
 
 * **Value 1** [`$value1`]
