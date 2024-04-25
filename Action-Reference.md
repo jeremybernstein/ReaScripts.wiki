@@ -15,17 +15,25 @@
     Parameter 1: time to subtract
     ```
 
-  * **Multiply** [`*`]
+  * **Multiply (rel.)** [`*`]
 
     ```
     Parameter 1: value by which to multiply the current position (final position is relative to item start)
+    Parameter 2: relative-mode (menu enum), one of:
     ```
 
-  * **Divide By** [`/`]
+    * **Item-Relative** [`$itemrel`]: operation is relative to the beginning of the containing item.
+    * **First-Event-Relative** [`$firstrel`]: operation is relative to the beginning of the first event.
+
+  * **Divide By (rel.)** [`/`]
 
     ```
     Parameter 1: value by which to divide the current position (final position is relative to item start)
+    Parameter 2: relative mode (menu enum), one of:
     ```
+
+    * **Item-Relative** [`$itemrel`]: operation is relative to the beginning of the containing item.
+    * **First-Event-Relative** [`$firstrel`]: operation is relative to the beginning of the first event.
 
   * **Round By** [`:round`]
 
@@ -79,14 +87,17 @@
     no parameters
     ```
 
-  * **Scale + Offset** [`:scaleoffset`]
+  * **Scale + Offset (rel.)** [`:scaleoffset`]
 
-    Scale (multiply) and offset (add) to the current position. Convenience method combining the two operations.
+    Scale (multiply) and offset (add) to the current position. Convenience method combining the two operations. As with the Multiply and Divide operators, you get a choice between item-relative (default) and first-selected-event-related scaling.
 
     ```
-    Parameter 1: scale factor
-    Parameter 2: offset time
+    Parameter 1: scale factor / offset time [param3]
+    Parameter 2: relative mode (menu enum), one of:
     ```
+
+    * **Item-Relative** [`$itemrel`]: operation is relative to the beginning of the containing item.
+    * **First-Event-Relative** [`$firstrel`]: operation is relative to the beginning of the first event.
 
 * **Length** [`$length`] *N.B.: NOTES ONLY*
 
@@ -217,23 +228,45 @@
     Parameter 2: maximum offset channel distance
     ```
 
-  * **Linear Change in Selection Range** [:`line`]
+  * **Ramp in Selection Range** [:`line`]
 
     Given the time domain of the selected events, generate a line between the minimum and maximum channel values and distribute it across all selected events. Or, if you prefer, the first event is set to the minimum, the last event is set to the maximum, and the events in-between are interpolated between those extremes based on their position.
 
     ```
     Parameter 1: lower bound of channel range
     Parameter 2: upper bound of channel range
+    Parameter 3: curve (menu enum), one of:
     ```
 
-  * **Relative Change in Selection Range** [`:relline`]
+    * **Linear** [`$lin`]
+    * **Exponential** [`$exp`]
+    * **Logarithmic** [`$log`]
+
+    ```
+    Parameter 4: exp/log factor: floating-point value
+    ```
+
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+
+  * **Relative Ramp in Selection Range** [`:relline`]
 
     Give the time domain of the selected events, generate a line between the minimum and maximum values and apply it as an offset to the channel value of all selected events.
 
     ```
-    Parameter 1: lower bound of channel offset range
-    Parameter 2: upper bound of channel offset range
+    Parameter 1: lower bound of relative channel range
+    Parameter 2: upper bound of relative channel range
+    Parameter 3: curve (menu enum), one of:
     ```
+    
+    * **Linear** [`$lin`]
+    * **Exponential** [`$exp`]
+    * **Logarithmic** [`$log`]
+    
+    ```
+    Parameter 4: exp/log factor: floating-point value
+    ```
+    
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
 
 * **Type** [`$type`]
 
@@ -255,38 +288,38 @@
 * **Property** [`$property`]
 
   * **Set to Fixed Value** [`=`]
-  
+
     Set the event flags.
-  
+
     ```
     Parameter 1: event flags (menu enum), one of:
     ```
-  
+
     * Clear [`0`]: unselected, unmuted
     * Selected [`1`]: selected, unmuted
     * Muted [`2`]: unselected, muted
     * Selected + Muted [`3`]: selected, muted
-  
+
   * **Add Property** [`:addprop`]
-  
+
     Add a single event flag.
-  
+
     ```
     Parameter 1: event flags (menu enum), one of:
     ```
-  
+
     * Selected [`1`]: selected, unmuted
     * Muted [`2`]: unselected, muted
     * Selected + Muted [`3`]: selected, muted
-  
+
   * **Remove Property** [`:removeprop`]
-  
+
     Remove a single event flag.
-  
+
     ```
     Parameter 1: event flags (menu enum), one of:
     ```
-  
+
     * Selected [`1`]: selected, unmuted
     * Muted [`2`]: unselected, muted
     * Selected + Muted [`3`]: selected, muted
@@ -296,7 +329,7 @@
     ```
     Parameter 1: curve type (menu enum), one of:
     ```
-  
+
     * Square [`$square`]
     * Linear [`$linear`]
     * Slow Start/End [`$slowstartend`]
@@ -388,23 +421,45 @@
     Parameter 1: mirror reference value
     ```
 
-  * **Linear Change in Selection Range** [:`line`]
+  * **Ramp in Selection Range** [:`line`]
 
     Given the time domain of the selected events, generate a line between the minimum and maximum values and distribute it across all selected events. Or, if you prefer, the first event is set to the minimum, the last event is set to the maximum, and the events in-between are interpolated between those extremes based on their position.
 
     ```
     Parameter 1: lower bound of value range
     Parameter 2: upper bound of value range
+    Parameter 3: curve (menu enum), one of:
     ```
 
-  * **Relative Change in Selection Range** [`:relline`]
+    * **Linear** [`$lin`]
+    * **Exponential** [`$exp`]
+    * **Logarithmic** [`$log`]
+
+    ```
+    Parameter 4: exp/log factor: floating-point value
+    ```
+
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+
+  * **Relative Ramp in Selection Range** [`:relline`]
 
     Give the time domain of the selected events, generate a line between the minimum and maximum values and apply it as an offset to the value of all selected events.
 
     ```
-    Parameter 1: lower bound of value offset range
-    Parameter 2: upper bound of value offset range
+    Parameter 1: lower bound of relative value range
+    Parameter 2: upper bound of relative value range
+    Parameter 3: curve (menu enum), one of:
     ```
+
+    * **Linear** [`$lin`]
+    * **Exponential** [`$exp`]
+    * **Logarithmic** [`$log`]
+
+    ```
+    Parameter 4: exp/log factor: floating-point value
+    ```
+
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
 
   * **Scale + Offset** [`:scaleoffset`]
 
@@ -494,23 +549,45 @@
     Parameter 1: mirror reference value
     ```
 
-  * **Linear Change in Selection Range** [:`line`]
+  * **Ramp in Selection Range** [:`line`]
 
     Given the time domain of the selected events, generate a line between the minimum and maximum values and distribute it across all selected events. Or, if you prefer, the first event is set to the minimum, the last event is set to the maximum, and the events in-between are interpolated between those extremes based on their position.
 
     ```
     Parameter 1: lower bound of value range
     Parameter 2: upper bound of value range
+    Parameter 3: curve (menu enum), one of:
     ```
 
-  * **Relative Change in Selection Range** [`:relline`]
+    * **Linear** [`$lin`]
+    * **Exponential** [`$exp`]
+    * **Logarithmic** [`$log`]
+
+    ```
+    Parameter 4: exp/log factor: floating-point value
+    ```
+
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+
+  * **Relative Ramp in Selection Range** [`:relline`]
 
     Give the time domain of the selected events, generate a line between the minimum and maximum values and apply it as an offset to the value of all selected events.
 
     ```
-    Parameter 1: lower bound of value offset range
-    Parameter 2: upper bound of value offset range
+    Parameter 1: lower bound of relative value range
+    Parameter 2: upper bound of relative value range
+    Parameter 3: curve (menu enum), one of:
     ```
+
+    * **Linear** [`$lin`]
+    * **Exponential** [`$exp`]
+    * **Logarithmic** [`$log`]
+
+    ```
+    Parameter 4: exp/log factor: floating-point value
+    ```
+
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
 
   * **Scale + Offset** [`:scaleoffset`]
 
@@ -602,23 +679,45 @@
     Parameter 1: mirror reference velocity
     ```
 
-  * **Linear Change in Selection Range** [:`line`]
+  * **Ramp in Selection Range** [:`line`]
 
-    Given the time domain of the selected events, generate a line between the minimum and maximum velocity values and distribute it across all selected events. Or, if you prefer, the first event is set to the minimum, the last event is set to the maximum, and the events in-between are interpolated between those extremes based on their position.
-
-    ```
-    Parameter 1: lower bound of velocity range
-    Parameter 2: upper bound of velocity range
-    ```
-
-  * **Relative Change in Selection Range** [`:relline`]
-
-    Give the time domain of the selected events, generate a line between the minimum and maximum values and apply it as an offset to the velocity value of all selected events.
+    Given the time domain of the selected events, generate a line between the minimum and maximum values and distribute it across all selected events. Or, if you prefer, the first event is set to the minimum, the last event is set to the maximum, and the events in-between are interpolated between those extremes based on their position.
 
     ```
-    Parameter 1: lower bound of velocity offset range
-    Parameter 2: upper bound of velocity offset range
+    Parameter 1: lower bound of value range
+    Parameter 2: upper bound of value range
+    Parameter 3: curve (menu enum), one of:
     ```
+
+    * **Linear** [`$lin`]
+    * **Exponential** [`$exp`]
+    * **Logarithmic** [`$log`]
+
+    ```
+    Parameter 4: exp/log factor: floating-point value
+    ```
+
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+
+  * **Relative Ramp in Selection Range** [`:relline`]
+
+    Give the time domain of the selected events, generate a line between the minimum and maximum values and apply it as an offset to the value of all selected events.
+
+    ```
+    Parameter 1: lower bound of relative value range
+    Parameter 2: upper bound of relative value range
+    Parameter 3: curve (menu enum), one of:
+    ```
+
+    * **Linear** [`$lin`]
+    * **Exponential** [`$exp`]
+    * **Logarithmic** [`$log`]
+
+    ```
+    Parameter 4: exp/log factor: floating-point value
+    ```
+
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
 
   * **Scale + Offset** [`:scaleoffset`]
 
@@ -710,23 +809,45 @@
     Parameter 1: mirror reference value
     ```
 
-  * **Linear Change in Selection Range** [:`line`]
+  * **Ramp in Selection Range** [:`line`]
 
-    Given the time domain of the selected events, generate a line between the minimum and maximum release velocity values and distribute it across all selected events. Or, if you prefer, the first event is set to the minimum, the last event is set to the maximum, and the events in-between are interpolated between those extremes based on their position.
+    Given the time domain of the selected events, generate a line between the minimum and maximum values and distribute it across all selected events. Or, if you prefer, the first event is set to the minimum, the last event is set to the maximum, and the events in-between are interpolated between those extremes based on their position.
 
     ```
     Parameter 1: lower bound of value range
     Parameter 2: upper bound of value range
+    Parameter 3: curve (menu enum), one of:
     ```
 
-  * **Relative Change in Selection Range** [`:relline`]
-
-    Give the time domain of the selected events, generate a line between the minimum and maximum values and apply it as an offset to the release velocity of all selected events.
+    * **Linear** [`$lin`]
+    * **Exponential** [`$exp`]
+    * **Logarithmic** [`$log`]
 
     ```
-    Parameter 1: lower bound of release velocity offset range
-    Parameter 2: upper bound of release velocity offset range
+    Parameter 4: exp/log factor: floating-point value
     ```
+
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+
+  * **Relative Ramp in Selection Range** [`:relline`]
+
+    Give the time domain of the selected events, generate a line between the minimum and maximum values and apply it as an offset to the value of all selected events.
+
+    ```
+    Parameter 1: lower bound of relative value range
+    Parameter 2: upper bound of relative value range
+    Parameter 3: curve (menu enum), one of:
+    ```
+
+    * **Linear** [`$lin`]
+    * **Exponential** [`$exp`]
+    * **Logarithmic** [`$log`]
+
+    ```
+    Parameter 4: exp/log factor: floating-point value
+    ```
+
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
 
   * **Scale + Offset** [`:scaleoffset`]
 
