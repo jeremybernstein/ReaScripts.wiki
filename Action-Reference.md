@@ -246,7 +246,7 @@
     Parameter 4: exp/log factor: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
 
   * **Relative Ramp in Selection Range** [`:relline`]
 
@@ -266,7 +266,7 @@
     Parameter 4: exp/log factor: floating-point value
     ```
     
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
 
 * **Type** [`$type`]
 
@@ -439,7 +439,7 @@
     Parameter 4: exp/log factor: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
 
   * **Relative Ramp in Selection Range** [`:relline`]
 
@@ -459,7 +459,7 @@
     Parameter 4: exp/log factor: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
 
   * **Scale + Offset** [`:scaleoffset`]
 
@@ -567,7 +567,7 @@
     Parameter 4: exp/log factor: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
 
   * **Relative Ramp in Selection Range** [`:relline`]
 
@@ -587,7 +587,7 @@
     Parameter 4: exp/log factor: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
 
   * **Scale + Offset** [`:scaleoffset`]
 
@@ -697,7 +697,7 @@
     Parameter 4: exp/log factor: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
 
   * **Relative Ramp in Selection Range** [`:relline`]
 
@@ -717,7 +717,7 @@
     Parameter 4: exp/log factor: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
 
   * **Scale + Offset** [`:scaleoffset`]
 
@@ -827,7 +827,7 @@
     Parameter 4: exp/log factor: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
 
   * **Relative Ramp in Selection Range** [`:relline`]
 
@@ -847,7 +847,7 @@
     Parameter 4: exp/log factor: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e^exp^ used as the logarithm base).
+    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
 
   * **Scale + Offset** [`:scaleoffset`]
 
