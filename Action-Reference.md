@@ -22,8 +22,8 @@
     Parameter 2: relative-mode (menu enum), one of:
     ```
 
-    * **Item-Relative** [`$itemrel`]: operation is relative to the beginning of the containing item.
-    * **First-Event-Relative** [`$firstrel`]: operation is relative to the beginning of the first event.
+    * Item-Relative [`$itemrel`]: operation is relative to the beginning of the containing item.
+    * First-Event-Relative [`$firstrel`]: operation is relative to the beginning of the first event.
 
   * **Divide By (rel.)** [`/`]
 
@@ -32,8 +32,8 @@
     Parameter 2: relative mode (menu enum), one of:
     ```
 
-    * **Item-Relative** [`$itemrel`]: operation is relative to the beginning of the containing item.
-    * **First-Event-Relative** [`$firstrel`]: operation is relative to the beginning of the first event.
+    * Item-Relative [`$itemrel`]: operation is relative to the beginning of the containing item.
+    * First-Event-Relative [`$firstrel`]: operation is relative to the beginning of the first event.
 
   * **Round By** [`:round`]
 
@@ -238,15 +238,16 @@
     Parameter 3: curve (menu enum), one of:
     ```
 
-    * **Linear** [`$lin`]
-    * **Exponential** [`$exp`]
-    * **Logarithmic** [`$log`]
+    * Linear [`$lin`]
+    * Exponential [`$exp`]
+    * Logarithmic [`$log`]
+    * S-Curve [`$scurve`]
 
     ```
-    Parameter 4: exp/log factor: floating-point value
+    Parameter 4: curve modifier: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
+    Non-linear curves support an additional value which sets (for exponential and logarithmic curves) the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base) -- with a default of 2 and a minimum of 0. For the S-Curve, it adjusts the curvature -- with a default 0.5 and a range of -1 - 1.
 
   * **Relative Ramp in Selection Range** [`:relline`]
 
@@ -258,15 +259,16 @@
     Parameter 3: curve (menu enum), one of:
     ```
     
-    * **Linear** [`$lin`]
-    * **Exponential** [`$exp`]
-    * **Logarithmic** [`$log`]
+    * Linear [`$lin`]
+    * Exponential [`$exp`]
+    * Logarithmic [`$log`]
+    * S-Curve [`$scurve`]
     
     ```
-    Parameter 4: exp/log factor: floating-point value
+    Parameter 4: curve modifier: floating-point value
     ```
     
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
+    Non-linear curves support an additional value which sets (for exponential and logarithmic curves) the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base) -- with a default of 2 and a minimum of 0. For the S-Curve, it adjusts the curvature -- with a default 0.5 and a range of -1 - 1.
 
 * **Type** [`$type`]
 
@@ -431,15 +433,16 @@
     Parameter 3: curve (menu enum), one of:
     ```
 
-    * **Linear** [`$lin`]
-    * **Exponential** [`$exp`]
-    * **Logarithmic** [`$log`]
+    * Linear [`$lin`]
+    * Exponential [`$exp`]
+    * Logarithmic [`$log`]
+    * S-Curve [`$scurve`]
 
     ```
-    Parameter 4: exp/log factor: floating-point value
+    Parameter 4: curve modifier: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
+    Non-linear curves support an additional value which sets (for exponential and logarithmic curves) the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base) -- with a default of 2 and a minimum of 0. For the S-Curve, it adjusts the curvature -- with a default 0.5 and a range of -1 - 1.
 
   * **Relative Ramp in Selection Range** [`:relline`]
 
@@ -451,15 +454,16 @@
     Parameter 3: curve (menu enum), one of:
     ```
 
-    * **Linear** [`$lin`]
-    * **Exponential** [`$exp`]
-    * **Logarithmic** [`$log`]
+    * Linear [`$lin`]
+    * Exponential [`$exp`]
+    * Logarithmic [`$log`]
+    * S-Curve [`$scurve`]
 
     ```
-    Parameter 4: exp/log factor: floating-point value
+    Parameter 4: curve modifier: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
+    Non-linear curves support an additional value which sets (for exponential and logarithmic curves) the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base) -- with a default of 2 and a minimum of 0. For the S-Curve, it adjusts the curvature -- with a default 0.5 and a range of -1 - 1.
 
   * **Scale + Offset** [`:scaleoffset`]
 
@@ -559,15 +563,16 @@
     Parameter 3: curve (menu enum), one of:
     ```
 
-    * **Linear** [`$lin`]
-    * **Exponential** [`$exp`]
-    * **Logarithmic** [`$log`]
+    * Linear [`$lin`]
+    * Exponential [`$exp`]
+    * Logarithmic [`$log`]
+    * S-Curve [`$scurve`]
 
     ```
-    Parameter 4: exp/log factor: floating-point value
+    Parameter 4: curve modifier: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
+    Non-linear curves support an additional value which sets (for exponential and logarithmic curves) the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base) -- with a default of 2 and a minimum of 0. For the S-Curve, it adjusts the curvature -- with a default 0.5 and a range of -1 - 1.
 
   * **Relative Ramp in Selection Range** [`:relline`]
 
@@ -579,15 +584,16 @@
     Parameter 3: curve (menu enum), one of:
     ```
 
-    * **Linear** [`$lin`]
-    * **Exponential** [`$exp`]
-    * **Logarithmic** [`$log`]
+    * Linear [`$lin`]
+    * Exponential [`$exp`]
+    * Logarithmic [`$log`]
+    * S-Curve [`$scurve`]
 
     ```
-    Parameter 4: exp/log factor: floating-point value
+    Parameter 4: curve modifier: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
+    Non-linear curves support an additional value which sets (for exponential and logarithmic curves) the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base) -- with a default of 2 and a minimum of 0. For the S-Curve, it adjusts the curvature -- with a default 0.5 and a range of -1 - 1.
 
   * **Scale + Offset** [`:scaleoffset`]
 
@@ -689,15 +695,16 @@
     Parameter 3: curve (menu enum), one of:
     ```
 
-    * **Linear** [`$lin`]
-    * **Exponential** [`$exp`]
-    * **Logarithmic** [`$log`]
+    * Linear [`$lin`]
+    * Exponential [`$exp`]
+    * Logarithmic [`$log`]
+    * S-Curve [`$scurve`]
 
     ```
-    Parameter 4: exp/log factor: floating-point value
+    Parameter 4: curve modifier: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
+    Non-linear curves support an additional value which sets (for exponential and logarithmic curves) the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base) -- with a default of 2 and a minimum of 0. For the S-Curve, it adjusts the curvature -- with a default 0.5 and a range of -1 - 1.
 
   * **Relative Ramp in Selection Range** [`:relline`]
 
@@ -709,15 +716,16 @@
     Parameter 3: curve (menu enum), one of:
     ```
 
-    * **Linear** [`$lin`]
-    * **Exponential** [`$exp`]
-    * **Logarithmic** [`$log`]
+    * Linear [`$lin`]
+    * Exponential [`$exp`]
+    * Logarithmic [`$log`]
+    * S-Curve [`$scurve`]
 
     ```
-    Parameter 4: exp/log factor: floating-point value
+    Parameter 4: curve modifier: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
+    Non-linear curves support an additional value which sets (for exponential and logarithmic curves) the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base) -- with a default of 2 and a minimum of 0. For the S-Curve, it adjusts the curvature -- with a default 0.5 and a range of -1 - 1.
 
   * **Scale + Offset** [`:scaleoffset`]
 
@@ -819,15 +827,16 @@
     Parameter 3: curve (menu enum), one of:
     ```
 
-    * **Linear** [`$lin`]
-    * **Exponential** [`$exp`]
-    * **Logarithmic** [`$log`]
+    * Linear [`$lin`]
+    * Exponential [`$exp`]
+    * Logarithmic [`$log`]
+    * S-Curve [`$scurve`]
 
     ```
-    Parameter 4: exp/log factor: floating-point value
+    Parameter 4: curve modifier: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
+    Non-linear curves support an additional value which sets (for exponential and logarithmic curves) the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base) -- with a default of 2 and a minimum of 0. For the S-Curve, it adjusts the curvature -- with a default 0.5 and a range of -1 - 1.
 
   * **Relative Ramp in Selection Range** [`:relline`]
 
@@ -839,15 +848,16 @@
     Parameter 3: curve (menu enum), one of:
     ```
 
-    * **Linear** [`$lin`]
-    * **Exponential** [`$exp`]
-    * **Logarithmic** [`$log`]
+    * Linear [`$lin`]
+    * Exponential [`$exp`]
+    * Logarithmic [`$log`]
+    * S-Curve [`$scurve`]
 
     ```
-    Parameter 4: exp/log factor: floating-point value
+    Parameter 4: curve modifier: floating-point value
     ```
 
-    Exponential and logarithmic curves support an additional value which sets the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base).
+    Non-linear curves support an additional value which sets (for exponential and logarithmic curves) the exponent for the operation (for `$exp`, it's the direct exponent used to calculate the curve; for `$log`, it's e<sup>exp</sup> used as the logarithm base) -- with a default of 2 and a minimum of 0. For the S-Curve, it adjusts the curvature -- with a default 0.5 and a range of -1 - 1.
 
   * **Scale + Offset** [`:scaleoffset`]
 
@@ -870,5 +880,11 @@
     ```
 
     * At Edit Cursor [`$atcursor`]
-    * Rel. Edit Cursor [`$relcursor`]: a time value relative to the edit cursor (e.g. `-0.1.00` would indicate a beat prior to the edit cursor position)
+    
+    * Item Start [`$itemstart`]
+    
+    * Item End [`$itemend`]
+    
     * At Position [`$atposition`]: an absolute time value in the project
+    
+      With the exception of *At Position*, all position modes offer a *Relative* option, allowing an event to be create at the desired position +- some relative time. So for instance, *At Edit Cursor - 0.1.00* to place an event 1 beat before the edit cursor positon.

@@ -43,6 +43,8 @@ If you hold the alt/option key, the _Save Preset…_ button becomes an _Export S
 
 There's a checkbox available when exporting a script (on by default, off for scripts exported previous to alpha.27), _Ignore Selection in Arrange View_. This means that, if your script uses the Active MIDI Editor scope with any of the modifiers (Selected Events, Active Note Row), and you trigger it from the Main context / Arrange view, the script will ignore the modifier and apply to everything. If you trigger the script from a MIDI context, it will pay attention to the modifier. This sounds a little complicated, but I think it's desirable behavior. If you want modified scope to be considered, even from the Arrange view, uncheck that box.
 
+Exported scripts can have a prefix (to help find them in the Actions window), by default this is `Xform_`, e.g. *Xform_myScript.lua* for the *myScript.tfmr* preset. You can set this prefix from the Gear menu (top right of the MIDI Transformer window), or delete it entirely, if you'd prefer.
+
 [note: It should probably go without saying that exported scripts from the MIDI Transformer will be somewhat less performant than something hand-crafted for a single purpose. The scripts should be more than fast enough for most usage, though.]
 
 ### **Keyboard Shortcuts**
@@ -58,3 +60,7 @@ Just a few convenience shortcuts...
 **Cmd/Ctrl-K**: disable a row (disabled rows are _not_ saved as such in the preset; disabling a row might screw up your parentheses)
 
 **Backspace**: delete a row
+
+---
+
+*This document reflect the state of the MIDI Transformer as of v1.0-beta.10*
