@@ -392,6 +392,14 @@
     Parameter 2: +- slop (MIDI value, or percent)
     ```
 
+  * **Equal (Note)** [`:eqnote`]
+
+    Select only notes of a specific note class (e.g. C, F#), which can be chosen from a menu. As such, it's only available for note events.
+
+    ```
+    Parameter 1: note class, one of { c, c#, d, d#, e, f, f#, g, g#, a, a#, b }
+    ```
+
   * **Greater Than** [`>`]
 
     ```
@@ -649,16 +657,16 @@
     Parameter 1: everyN configuration
     ```
 
-  * **Every N event (note)** [`:everyNnote`]
+  * **Every N event (Note)** [`:everyNnote`]
 
     See the description for `:everyN` above for more information. This version selects only notes of a specific note class (e.g. C, F#), which can be chosen from a menu. As such, it's only available for note events.
 
     ```
     Parameter 1: everyN configuration
-    Parameter 2: note class, one of { c, c#, d, d#, e, f, f#, g, g#, a, b }
+    Parameter 2: note class, one of { c, c#, d, d#, e, f, f#, g, g#, a, a#, b }
     ```
 
-  * **Every N event (note#)** [`:everyNnotenum`]
+  * **Every N event (Note #)** [`:everyNnotenum`]
 
     See the description for `:everyN` above for more information. This version selects only notes of a specific pitch (e.g. `60`, AKA "C3"). As such, it's only available for note events.
 

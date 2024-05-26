@@ -63,4 +63,4 @@ Just a few convenience shortcuts...
 
 ---
 
-*This document reflect the state of the MIDI Transformer as of v1.0-beta.10*
+*This document reflect the state of the MIDI Transformer as of v1.0-beta.15*
