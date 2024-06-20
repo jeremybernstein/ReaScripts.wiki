@@ -1,4 +1,7 @@
 ## Documentation
 
 * [MIDI Transformer - Detailed Documentation](https://github.com/jeremybernstein/ReaScripts/wiki/MIDI-Transformer-%E2%80%90-Detailed-Documentation)
-* [MIDI Transformer - QuickStart Guide (PDF from smandrap)](./guide/Transformer_Quickstart_Guide.pdf)
+
+* [MIDI Transformer - QuickStart Guide (by smandrap)](./guide/Transformer_Quickstart_Guide.md)
+
+  
