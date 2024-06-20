@@ -21,7 +21,7 @@ Although this script is very heavily based on the Logical Editor, it departs fro
 
 _@smandrap and @__Stevie__, who assisted in testing over the past several weeks, were so kind as to put together a bunch of Factory Presets to get you started. I'd like to take this opportunity to publicly thank them for their patience, diligence and wisdom along the way to getting this out the door. Anyway, you can find their great work from the Recall Presets… menu at the top-left of the Transformer pane._
 
-*Also, check out [@smandrap's Quickstart Guide](./guide/Transformer_Quickstart_Guide) for a quick introduction to the usage and operation of Transformer!*
+*Also, check out [@smandrap's Quickstart Guide](https://github.com/jeremybernstein/ReaScripts/wiki/guide/Transformer_Quickstart_Guide) for a quick introduction to the usage and operation of Transformer!*
 
 ### Availability
 
