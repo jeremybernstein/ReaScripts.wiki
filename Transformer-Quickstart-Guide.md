@@ -44,7 +44,7 @@ Example:
 
 Consider this passage:
 
-![Schermata 2024-05-07 alle 15.56.12.png](/Users/Federico/Desktop/trguide/Transformer%20Quickstart%20Guide%20-%20Images/1.png)
+![Schermata 2024-05-07 alle 15.56.12.png](./Transformer%20Quickstart%20Guide%20-%20Images/1.png)
 
 Cool. Now let’s say you want to add 25 velocity to all 16th notes in the passage. The above example is pretty short, so you can do this easily with the mouse, but imagine having 64 measures to process… Good luck with that.
 
@@ -52,7 +52,7 @@ In Transformer let’s search for all the Notes with Length Equal to 1/16th by i
 
 
 
-![I won’t explain the *exact* steps to obtain this result. The purpose of this guide is letting **you** click around to discover stuff in order to get comfy with Transformer’s interface.](Transformer%20Quickstart%20Guide%20-%20Images/2.png)
+![I won’t explain the *exact* steps to obtain this result. The purpose of this guide is letting **you** click around to discover stuff in order to get comfy with Transformer’s interface.](./Transformer%20Quickstart%20Guide%20-%20Images/2.png)
 
 
 
@@ -60,13 +60,13 @@ The above is you saying: “Hey Mr. Transformer, please find all notes that are 
 
 
 
-![Schermata 2024-05-07 alle 16.14.41.png](Transformer%20Quickstart%20Guide%20-%20Images/3.png)
+![Schermata 2024-05-07 alle 16.14.41.png](./Transformer%20Quickstart%20Guide%20-%20Images/3.png)
 
 
 
 Cool, now go on, hit **Apply** and look at what happened in your MIDI Editor
 
-![Schermata 2024-05-07 alle 16.16.21.png](Transformer%20Quickstart%20Guide%20-%20Images/4.png)
+![Schermata 2024-05-07 alle 16.16.21.png](./Transformer%20Quickstart%20Guide%20-%20Images/4.png)
 
 Congratulations, you just created your first Transformer Preset. You can save it by pressing the **Save Preset** button at the bottom of the window, or **Export as Script** by Alt+Clicking that button. (Yes you read it right, Transformer can export the presets you create and make it automagically appear in REAPER’s Action List, ready to be assigned to a keyboard shortcut.)
 
