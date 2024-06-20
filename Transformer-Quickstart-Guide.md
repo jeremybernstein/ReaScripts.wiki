@@ -51,8 +51,8 @@ Cool. Now let’s say you want to add 25 velocity to all 16th notes in the passa
 In Transformer let’s search for all the Notes with Length Equal to 1/16th by inserting and defining some *Selection Criterias:* Click **Insert Criteria** twice, Select **Type** and **Length** from the dropdowns in the *Target* column and adjust the parameters to make your table look like the following:
 
 
-
-![I won’t explain the *exact* steps to obtain this result. The purpose of this guide is letting **you** click around to discover stuff in order to get comfy with Transformer’s interface.](/images/guide/2.png)
+[[/images/guide/2.png|Image 2]
+*I won’t explain the *exact* steps to obtain this result. The purpose of this guide is letting **you** click around to discover stuff in order to get comfy with Transformer’s interface.*
 
 
 
