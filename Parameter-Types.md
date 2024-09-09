@@ -58,10 +58,12 @@
     * `$1/1` (1 measure)
     * `$2/1` (2 measures)
     * `$4/1` (4 measures)
-  * Dotted or Triplet flags, one of:
+  * Dotted, Triplet and Swing flags, one of:
     * `-` (no flags)
     * `d` (dotted)
     * `t` (triplet)
+    * `r` (REAPER-style swing)
+    * `m` (MPC-style swing)
   * Wants Bar Restart flag, one of:
     * `-` (no bar restart)
     * `b` (bar restart)
@@ -69,6 +71,12 @@
   * Slop After (percent of grid division), e.g. `10.8`
 
   A complete metric grid expression might look like `$1/16|t|-|5.00|10.00`, meaning triplet 16th notes, no bar restart, pre-slop 5%, post-slop 10%.
+
+  ***About Swing***: The 'Swing' option for quantizing event position (and note-off position) can be switched between MPC and REAPER modes.
+
+  * *MPC mode* is centered on `50`. `0` moves the event fully 1 grid unit to the left, `100` moves the event 1 grid unit to the right. `66` is a triplet swing to the right, `33` a triplet swing to the left, etc. This is how Roger Linn designed the MPC swing and is also what Logic uses.
+
+  * *REAPER mode* is centered on `0`. `-100` moves the note 1/2 grid unit to the left, `100` moves the note 1/2 grid unit to the right. `64` is a triplet swing to the right. This is the swing mode used in the REAPER quantize dialog.
 
 * **musical time**
 

@@ -58,5 +58,6 @@ The Action Scope has some post-processing options related to selection:
 * **Do Nothing**: do nothing
 * **Add To Existing Selection**: add the transformed events to the current selection
 * **Exclusive Select**: deselect everything, then add the transformed events to the current selection
+* **Deselect Transformed Events**: deselect all transformed events
 
 When chaining exported scripts (see below) using a Custom Action, knowing what's selected at the end will make your life easier.
